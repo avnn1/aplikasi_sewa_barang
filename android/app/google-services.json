@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550633579256",
+    "project_id": "sewaaw-barang",
+    "storage_bucket": "sewaaw-barang.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550633579256:android:39a01c941c7ff30caf510d",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_sewa_barang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_0itlLcR8yhHN4dn795sVwqjvAHQzo9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
