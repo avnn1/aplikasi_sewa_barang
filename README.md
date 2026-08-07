@@ -33,3 +33,22 @@ aplikasi_sewa_barang/
 ├── firebase.json             # Konfigurasi layanan Firebase
 ├── pubspec.yaml              # Dependensi pustaka Flutter
 └── README.md                 # Dokumentasi proyek
+
+🚀 Cara Menjalankan Project
+1. Prasyarat
+Flutter SDK (v3.0.0 atau yang terbaru)
+Android Studio / VS Code dengan ekstensi Flutter & Dart
+Emulator Android / Perangkat Fisik (Aktifkan USB Debugging)
+2. Clone Repository
+bash
+git clone https://github.com/avnn1/aplikasi_sewa_barang.git
+cd aplikasi_sewa_barang
+3. Install Dependensi Flutter
+bash
+flutter pub get
+4. Konfigurasi Firebase (Jika Memperbarui Backend)
+Pastikan file konfigurasi Firebase (google-services.json di folder android/app/ atau firebase_options.dart) sudah dikonfigurasi sesuai dengan proyek Firebase Anda.
+
+5. Jalankan Aplikasi
+bash
+flutter run
